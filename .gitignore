@@ -1,0 +1,19 @@
+# Binaries
+barter
+*.exe
+*.out
+
+# Wallet data
+wallets/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.test
+*.prof
